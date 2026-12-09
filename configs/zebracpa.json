@@ -1,0 +1,11 @@
+{
+  "scheme": "ZebraCPA",
+  "B": 1,
+  "tau_a": 2,
+  "tau_rs": 2,
+  "classification": "EXPERIMENT_SELECTED",
+  "calibration_summary": "results/processed/calibration_summary.json",
+  "calibration_raw_sha256": "6facdeed5c1af089e4911c46d13899677f0ce239fbba7c6baab1010c814619dd",
+  "safety_limit": 10000,
+  "production_randomness": "OS getrandom; deterministic seeds only in explicit test/benchmark mode"
+}

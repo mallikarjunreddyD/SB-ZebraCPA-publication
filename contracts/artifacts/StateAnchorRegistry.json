@@ -1,0 +1,424 @@
+{
+  "compiler_version": "0.8.30+commit.73712a01",
+  "compiler_sha256": "0xf3e987dc6ecebd4bd350c48edcbc320b46cf9e3109bd3fc3d88f1acaf4c428f7",
+  "compiler_url": "https://raw.githubusercontent.com/ethereum/solc-bin/gh-pages/linux-amd64/solc-linux-amd64-v0.8.30+commit.73712a01",
+  "settings": {
+    "optimizer": {
+      "enabled": true,
+      "runs": 200
+    },
+    "evmVersion": "berlin",
+    "outputSelection": {
+      "*": {
+        "*": [
+          "abi",
+          "metadata",
+          "evm.bytecode.object",
+          "evm.deployedBytecode.object",
+          "evm.deployedBytecode.immutableReferences"
+        ]
+      }
+    }
+  },
+  "abi": [
+    {
+      "inputs": [],
+      "stateMutability": "nonpayable",
+      "type": "constructor"
+    },
+    {
+      "inputs": [],
+      "name": "NonIncreasingVersion",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "Unauthorized",
+      "type": "error"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "uint64",
+          "name": "version",
+          "type": "uint64"
+        },
+        {
+          "indexed": true,
+          "internalType": "bytes32",
+          "name": "root",
+          "type": "bytes32"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "blockNumber",
+          "type": "uint256"
+        }
+      ],
+      "name": "StateAnchored",
+      "type": "event"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint64",
+          "name": "version",
+          "type": "uint64"
+        },
+        {
+          "internalType": "bytes32",
+          "name": "root",
+          "type": "bytes32"
+        }
+      ],
+      "name": "anchor",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "authority",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint64",
+          "name": "version",
+          "type": "uint64"
+        }
+      ],
+      "name": "getAnchor",
+      "outputs": [
+        {
+          "internalType": "bytes32",
+          "name": "",
+          "type": "bytes32"
+        },
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        },
+        {
+          "internalType": "bool",
+          "name": "",
+          "type": "bool"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "hasLatest",
+      "outputs": [
+        {
+          "internalType": "bool",
+          "name": "",
+          "type": "bool"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "latestAnchor",
+      "outputs": [
+        {
+          "internalType": "bool",
+          "name": "",
+          "type": "bool"
+        },
+        {
+          "internalType": "uint64",
+          "name": "",
+          "type": "uint64"
+        },
+        {
+          "internalType": "bytes32",
+          "name": "",
+          "type": "bytes32"
+        },
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "latestRoot",
+      "outputs": [
+        {
+          "internalType": "bytes32",
+          "name": "",
+          "type": "bytes32"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "latestVersion",
+      "outputs": [
+        {
+          "internalType": "uint64",
+          "name": "",
+          "type": "uint64"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    }
+  ],
+  "creation_bytecode": "0x60a0604052348015600f57600080fd5b50336080526080516103e46100366000396000818161018c015261021a01526103e46000f3fe608060405234801561001057600080fd5b506004361061007d5760003560e01c8063a68552081161005b578063a685520814610172578063bf7e214f14610187578063c07f47d4146101c6578063d7b0fef1146101f857600080fd5b8063048207ae14610082578063245c88d8146100fb5780633cdb3af014610155575b600080fd5b6100d9610090366004610362565b67ffffffffffffffff16600090815260026020818152604092839020835160608101855281548082526001830154938201849052919093015460ff161515929093018290529192565b6040805193845260208401929092521515908201526060015b60405180910390f35b600080546001805467ffffffffffffffff610100840416808552600260205260409094209091015460ff909216929160408051941515855267ffffffffffffffff90931660208501529183015260608201526080016100f2565b6000546101629060ff1681565b60405190151581526020016100f2565b610185610180366004610384565b61020f565b005b6101ae7f000000000000000000000000000000000000000000000000000000000000000081565b6040516001600160a01b0390911681526020016100f2565b6000546101df90610100900467ffffffffffffffff1681565b60405167ffffffffffffffff90911681526020016100f2565b61020160015481565b6040519081526020016100f2565b336001600160a01b037f00000000000000000000000000000000000000000000000000000000000000001614610257576040516282b42960e81b815260040160405180910390fd5b60005460ff16801561027e575060005467ffffffffffffffff610100909104811690831611155b1561029c5760405163d4f2a47360e01b815260040160405180910390fd5b60408051606081018252828152436020808301828152600184860181815267ffffffffffffffff89166000818152600280875289822098518955945188850155915196909301805460ff191696151596909617909555845468ffffffffffffffffff1916610100830217811790945592859055925190815283927fa751a490ffcc67150c8abad0c63389908d28043bf7a30e0072e897d099dccf40910160405180910390a35050565b803567ffffffffffffffff8116811461035d57600080fd5b919050565b60006020828403121561037457600080fd5b61037d82610345565b9392505050565b6000806040838503121561039757600080fd5b6103a083610345565b94602093909301359350505056fea26469706673582212203fc1b3204e65540f97b6d8bbb0145160973490205cd304af0b4545c703192f1564736f6c634300081e0033",
+  "runtime_bytecode": "0x608060405234801561001057600080fd5b506004361061007d5760003560e01c8063a68552081161005b578063a685520814610172578063bf7e214f14610187578063c07f47d4146101c6578063d7b0fef1146101f857600080fd5b8063048207ae14610082578063245c88d8146100fb5780633cdb3af014610155575b600080fd5b6100d9610090366004610362565b67ffffffffffffffff16600090815260026020818152604092839020835160608101855281548082526001830154938201849052919093015460ff161515929093018290529192565b6040805193845260208401929092521515908201526060015b60405180910390f35b600080546001805467ffffffffffffffff610100840416808552600260205260409094209091015460ff909216929160408051941515855267ffffffffffffffff90931660208501529183015260608201526080016100f2565b6000546101629060ff1681565b60405190151581526020016100f2565b610185610180366004610384565b61020f565b005b6101ae7f000000000000000000000000000000000000000000000000000000000000000081565b6040516001600160a01b0390911681526020016100f2565b6000546101df90610100900467ffffffffffffffff1681565b60405167ffffffffffffffff90911681526020016100f2565b61020160015481565b6040519081526020016100f2565b336001600160a01b037f00000000000000000000000000000000000000000000000000000000000000001614610257576040516282b42960e81b815260040160405180910390fd5b60005460ff16801561027e575060005467ffffffffffffffff610100909104811690831611155b1561029c5760405163d4f2a47360e01b815260040160405180910390fd5b60408051606081018252828152436020808301828152600184860181815267ffffffffffffffff89166000818152600280875289822098518955945188850155915196909301805460ff191696151596909617909555845468ffffffffffffffffff1916610100830217811790945592859055925190815283927fa751a490ffcc67150c8abad0c63389908d28043bf7a30e0072e897d099dccf40910160405180910390a35050565b803567ffffffffffffffff8116811461035d57600080fd5b919050565b60006020828403121561037457600080fd5b61037d82610345565b9392505050565b6000806040838503121561039757600080fd5b6103a083610345565b94602093909301359350505056fea26469706673582212203fc1b3204e65540f97b6d8bbb0145160973490205cd304af0b4545c703192f1564736f6c634300081e0033",
+  "immutable_references": {
+    "11": [
+      {
+        "length": 32,
+        "start": 396
+      },
+      {
+        "length": 32,
+        "start": 538
+      }
+    ]
+  },
+  "metadata": {
+    "compiler": {
+      "version": "0.8.30+commit.73712a01"
+    },
+    "language": "Solidity",
+    "output": {
+      "abi": [
+        {
+          "inputs": [],
+          "stateMutability": "nonpayable",
+          "type": "constructor"
+        },
+        {
+          "inputs": [],
+          "name": "NonIncreasingVersion",
+          "type": "error"
+        },
+        {
+          "inputs": [],
+          "name": "Unauthorized",
+          "type": "error"
+        },
+        {
+          "anonymous": false,
+          "inputs": [
+            {
+              "indexed": true,
+              "internalType": "uint64",
+              "name": "version",
+              "type": "uint64"
+            },
+            {
+              "indexed": true,
+              "internalType": "bytes32",
+              "name": "root",
+              "type": "bytes32"
+            },
+            {
+              "indexed": false,
+              "internalType": "uint256",
+              "name": "blockNumber",
+              "type": "uint256"
+            }
+          ],
+          "name": "StateAnchored",
+          "type": "event"
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "uint64",
+              "name": "version",
+              "type": "uint64"
+            },
+            {
+              "internalType": "bytes32",
+              "name": "root",
+              "type": "bytes32"
+            }
+          ],
+          "name": "anchor",
+          "outputs": [],
+          "stateMutability": "nonpayable",
+          "type": "function"
+        },
+        {
+          "inputs": [],
+          "name": "authority",
+          "outputs": [
+            {
+              "internalType": "address",
+              "name": "",
+              "type": "address"
+            }
+          ],
+          "stateMutability": "view",
+          "type": "function"
+        },
+        {
+          "inputs": [
+            {
+              "internalType": "uint64",
+              "name": "version",
+              "type": "uint64"
+            }
+          ],
+          "name": "getAnchor",
+          "outputs": [
+            {
+              "internalType": "bytes32",
+              "name": "",
+              "type": "bytes32"
+            },
+            {
+              "internalType": "uint256",
+              "name": "",
+              "type": "uint256"
+            },
+            {
+              "internalType": "bool",
+              "name": "",
+              "type": "bool"
+            }
+          ],
+          "stateMutability": "view",
+          "type": "function"
+        },
+        {
+          "inputs": [],
+          "name": "hasLatest",
+          "outputs": [
+            {
+              "internalType": "bool",
+              "name": "",
+              "type": "bool"
+            }
+          ],
+          "stateMutability": "view",
+          "type": "function"
+        },
+        {
+          "inputs": [],
+          "name": "latestAnchor",
+          "outputs": [
+            {
+              "internalType": "bool",
+              "name": "",
+              "type": "bool"
+            },
+            {
+              "internalType": "uint64",
+              "name": "",
+              "type": "uint64"
+            },
+            {
+              "internalType": "bytes32",
+              "name": "",
+              "type": "bytes32"
+            },
+            {
+              "internalType": "uint256",
+              "name": "",
+              "type": "uint256"
+            }
+          ],
+          "stateMutability": "view",
+          "type": "function"
+        },
+        {
+          "inputs": [],
+          "name": "latestRoot",
+          "outputs": [
+            {
+              "internalType": "bytes32",
+              "name": "",
+              "type": "bytes32"
+            }
+          ],
+          "stateMutability": "view",
+          "type": "function"
+        },
+        {
+          "inputs": [],
+          "name": "latestVersion",
+          "outputs": [
+            {
+              "internalType": "uint64",
+              "name": "",
+              "type": "uint64"
+            }
+          ],
+          "stateMutability": "view",
+          "type": "function"
+        }
+      ],
+      "devdoc": {
+        "kind": "dev",
+        "methods": {},
+        "version": 1
+      },
+      "userdoc": {
+        "kind": "user",
+        "methods": {},
+        "notice": "Stores application roots, not the EVM stateRoot. Research devnet.",
+        "version": 1
+      }
+    },
+    "settings": {
+      "compilationTarget": {
+        "StateAnchorRegistry.sol": "StateAnchorRegistry"
+      },
+      "evmVersion": "berlin",
+      "libraries": {},
+      "metadata": {
+        "bytecodeHash": "ipfs"
+      },
+      "optimizer": {
+        "enabled": true,
+        "runs": 200
+      },
+      "remappings": []
+    },
+    "sources": {
+      "StateAnchorRegistry.sol": {
+        "keccak256": "0x742b22dfa2e279909061dde8452fe042aba0a020ed9ba572e76083ae266800f3",
+        "license": "MIT",
+        "urls": [
+          "bzz-raw://7b70c625e256436682511c5e835a8b83404449140cef7c6b0cf16c64c5ae5195",
+          "dweb:/ipfs/QmWPy1buX2hPP5R746QHv7K63evQw1hSUKtGvuHkajd538"
+        ]
+      }
+    },
+    "version": 1
+  },
+  "source_sha256": "044d27c869b31da41da655a9d855dcdbe14d108b71529db98637c55f8e31fd12",
+  "abi_sha256": "f8fba779aedb699a999bab411a336b93493238205d9f843c9f1643f0dce9f305",
+  "creation_bytecode_sha256": "d56dd0bbe99b8964f77e80be390339b79eb52554ed0efd4314adddf020b01b17",
+  "runtime_bytecode_sha256": "74d9769341472956506b9936fabbd9d2b826fd4e12047035ad950cc0ad0a8d25"
+}

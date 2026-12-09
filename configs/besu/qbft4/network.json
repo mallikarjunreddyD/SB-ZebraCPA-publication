@@ -1,0 +1,44 @@
+{
+  "chain_id": 1337,
+  "besu_version": "25.10.0",
+  "image_tag": "hyperledger/besu:25.10.0",
+  "image_digest": "sha256:11dd3a2f44ad1cafb39cbe27d6ee57b053733c257812cc8a0264ade9e6cc0778",
+  "image": "hyperledger/besu:25.10.0@sha256:11dd3a2f44ad1cafb39cbe27d6ee57b053733c257812cc8a0264ade9e6cc0778",
+  "validators": [
+    {
+      "id": "validator-1",
+      "address": "0x09ca9d8B1F8e050190C1f03A47378eE470290F20",
+      "public_key": "3a10d82f71e1d1f3dfd758968f81e7fa3be4735d77fc8580303aa0460c68e57fca8dcf36dd9ee1e1eafa356599d177fd49136e165a1531105c6b6b373d1273fa",
+      "rpc_url": "http://127.0.0.1:18545",
+      "ip": "10.244.44.11"
+    },
+    {
+      "id": "validator-2",
+      "address": "0x9f776c3ed09FF3d837328Fe7b8CE8D74b37e29BC",
+      "public_key": "10e3b569304d5c30a831511b45f7e84c6109af9f7a9b29288dcddc3716a838441b211037b803094de774930e8d03d507dbc56d3dc8b210118e6b7b8d4a8bfe8e",
+      "rpc_url": "http://127.0.0.1:18546",
+      "ip": "10.244.44.12"
+    },
+    {
+      "id": "validator-3",
+      "address": "0x06efc1697ED14D3435fF66bD30D41cF9Da7022b8",
+      "public_key": "d520f11f27deda1eb322621b1029c6938d78c0eb35d73026b11e91d0c5446e8acf8a9a54b0da04380c949c974a0f97225029b10c5a4a4a8c5ebbc82b00ccbfed",
+      "rpc_url": "http://127.0.0.1:18547",
+      "ip": "10.244.44.13"
+    },
+    {
+      "id": "validator-4",
+      "address": "0x0D96bcb70A24F89c784a97f64125f16fbabA4Ef4",
+      "public_key": "012baae68be89a3c5a57f7e34d119f57b9379061b27026c178147d5a851ce03c1369dec1724766fac75e5f9dd12b02ed40fab5049f4675667b069da27c3d7ce8",
+      "rpc_url": "http://127.0.0.1:18548",
+      "ip": "10.244.44.14"
+    }
+  ],
+  "genesis_method": "deterministic documented QBFT RLP; independently checked by Besu rlp encode at startup",
+  "qbft": {
+    "blockperiodseconds": 1,
+    "epochlength": 30000,
+    "requesttimeoutseconds": 2
+  },
+  "required_quorum": 3
+}

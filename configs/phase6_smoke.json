@@ -1,0 +1,51 @@
+{
+  "classification": "smoke validation; not paper results",
+  "message_bytes": 5120,
+  "ring_sizes": [
+    6
+  ],
+  "normal_registry_size": 1000,
+  "registry_sizes": [
+    1000
+  ],
+  "microbenchmark_warmups": 1,
+  "microbenchmark_repetitions": 2,
+  "build_repetitions": 1,
+  "revocation_repetitions": 2,
+  "freshness_windows": [
+    1,
+    2,
+    5
+  ],
+  "freshness_lags": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "evidence_delay_ms": [
+    0,
+    50,
+    100,
+    250,
+    500,
+    1000
+  ],
+  "evidence_delay_repetitions": 2,
+  "default_delta_blocks": 2,
+  "chain_id": 1337,
+  "validator_count": 4,
+  "required_quorum": 3,
+  "qbft_block_period_seconds": 1,
+  "qbft_request_timeout_seconds": 2,
+  "seed": 20261019,
+  "tau_a": 2,
+  "tau_rs": 2,
+  "domain_id": 7,
+  "live_ring_size": 10,
+  "rpc_deadline_seconds": 60,
+  "poll_interval_seconds": 0.02
+}

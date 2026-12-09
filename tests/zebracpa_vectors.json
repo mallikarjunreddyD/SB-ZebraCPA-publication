@@ -1,0 +1,101 @@
+[
+  {
+    "parameter_set": "ZebraCPA-v1-B1-ta2-tr2-N6",
+    "N": 6,
+    "seed": "f319bdd7a5e9997349b30a25171c7875570378ac9e4913f117c97ec91c32427a",
+    "signer": 0,
+    "message_sha256": "13435be226cd30c6bdb92b631d34acdab0dc650c335fce9bcee30c35b0925603",
+    "ring_sha256": "3def535e14ffc2f4aed06b00c90b12204e39806244d9e159b2e5f3487ccb1794",
+    "signature_sha256": "f0434bc1781305b203a1b6c984b8dcb067da133637c0139c788fb6646e3d0312",
+    "verified": true,
+    "attempts": 23
+  },
+  {
+    "parameter_set": "ZebraCPA-v1-B1-ta2-tr2-N6",
+    "N": 6,
+    "seed": "76b78680ae4da600c6c4b6bea9148dfe5c00ffb05c7301644ae78a41d2af8a58",
+    "signer": 3,
+    "message_sha256": "2e5e86c2c1aa863586b946f121eb8c6f72adff4621df95ec4e150b1d653800b3",
+    "ring_sha256": "918e0502d2a9d371dafa90cb3951ecc69db9ac81ef54109ddca5ebe599c0b8f7",
+    "signature_sha256": "9b92692be8f1a278e0f44ec0c7c8ee76b020d14f276d5413026eda8544417419",
+    "verified": true,
+    "attempts": 1
+  },
+  {
+    "parameter_set": "ZebraCPA-v1-B1-ta2-tr2-N6",
+    "N": 6,
+    "seed": "89d4c555ad584ff3ae7f41bb7d8cf7c2586effec8099c654a2180c78954b9090",
+    "signer": 5,
+    "message_sha256": "ddb4231fce5393f9d73e7fc2bfd1522ee9162d3363523d474fa96bd6b8b7a24e",
+    "ring_sha256": "dded29f4567bcd5337eb9db48200a2bf38bf21b1f5be7aa42b290666948b1a6a",
+    "signature_sha256": "eb04109c82df98e2ff07cd23e4a9b06fa676960e36660b0bc889f98152d5d1cd",
+    "verified": true,
+    "attempts": 9
+  },
+  {
+    "parameter_set": "ZebraCPA-v1-B1-ta2-tr2-N10",
+    "N": 10,
+    "seed": "b9b875ff18d279b6a2ff85a91d548ba623fd9be0799ff91c76350088846f2025",
+    "signer": 0,
+    "message_sha256": "3d05cc0a112c972bdcc968692e2bd97a6f79679adae9615483e4e0a1d2c56c05",
+    "ring_sha256": "bcb251b21d574a2918b89d63393df0dedbf334ee2d97255766374905a9726a9d",
+    "signature_sha256": "29ee6baa51807ba0ba9a2a01da7be4f808e1781c32f007731c463ec67b5037db",
+    "verified": true,
+    "attempts": 2
+  },
+  {
+    "parameter_set": "ZebraCPA-v1-B1-ta2-tr2-N10",
+    "N": 10,
+    "seed": "b260a4b3423094c4963c6a35f359b747f570a055baa1e71d00e40cf098550ba0",
+    "signer": 5,
+    "message_sha256": "f70372bab400e7e204a1358e03771e27b351e5ac033eaf5afa489b41f2171af1",
+    "ring_sha256": "f2cc5c05f5c3af7c87e8f3c986397808c15ece86e820016e9a25e351fe10bc4a",
+    "signature_sha256": "6d566f19c0343a7c5ecc22df29b477e6994817ef39dd28c396939f80bcfe13fe",
+    "verified": true,
+    "attempts": 28
+  },
+  {
+    "parameter_set": "ZebraCPA-v1-B1-ta2-tr2-N10",
+    "N": 10,
+    "seed": "721fc513341cdda4061aabd1402d027fe5481b8cfb5ecc0e298d9851d85db727",
+    "signer": 9,
+    "message_sha256": "8867a99b341b10b4543baf14651b775e1e4ac4ae98a99b0da1053f927b2e115c",
+    "ring_sha256": "be63239a34d1097bdcfc1defc709ba40863e8045d41d8474e6d47135f34968e7",
+    "signature_sha256": "37a160072c7a7f4f0a66c2bf53504b647e4d59fa9d44434ef09a4d6f5678ea2a",
+    "verified": true,
+    "attempts": 5
+  },
+  {
+    "parameter_set": "ZebraCPA-v1-B1-ta2-tr2-N20",
+    "N": 20,
+    "seed": "ae4900a8a1713f3c97cd591aa25e21cb6b4ec138b33b2b7ed01a6e9b07069ca7",
+    "signer": 0,
+    "message_sha256": "69c305d2dfdd6085d28a55126d479284a2b79634ba6b3aabe8005de3f239e7a0",
+    "ring_sha256": "328db7daa24561de9d73d73d4ddab52c2a4559e8a302eeab2850f598ac6ee50e",
+    "signature_sha256": "caed5020960a8eb66362d9e3eca14b386ddc2a1145e5f3f245261f4f674a38fc",
+    "verified": true,
+    "attempts": 27
+  },
+  {
+    "parameter_set": "ZebraCPA-v1-B1-ta2-tr2-N20",
+    "N": 20,
+    "seed": "87af32bb6efaef9ee2c87fe6d5e32e3bdb15d53047c902673299386bd8f69486",
+    "signer": 10,
+    "message_sha256": "77d3b390fc4cf20b77dc2fbe7cf0c86f2761d148c43add1d6ae3c6732d76d146",
+    "ring_sha256": "33e71a90e53dc661baede783f1f2b9a170d2f8535de0b73b71dfdfe70d567b70",
+    "signature_sha256": "8d4b71805a49d259aa507e1d8e8569bfceb2a808b049483a21335a8266324dd9",
+    "verified": true,
+    "attempts": 2
+  },
+  {
+    "parameter_set": "ZebraCPA-v1-B1-ta2-tr2-N20",
+    "N": 20,
+    "seed": "6939417ab95729c421561a7994c1a12a4da5a4cabbda81865a8d3f60f2e3e4fa",
+    "signer": 19,
+    "message_sha256": "3fc03fe4aea578edf6fe9de34b16638688df28f9e8415fb0c589850c9e4b8177",
+    "ring_sha256": "2f022f887366ad95708c8f0794d3859c58d6addc1d8d25ed83f87675a6c95af9",
+    "signature_sha256": "01ed8f9866259519be22d76b3c293c2707d85cb4becb120c37fc795b1bc996e0",
+    "verified": true,
+    "attempts": 9
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "language": "Solidity",
+  "sources": {
+    "StateAnchorRegistry.sol": {
+      "content": "// SPDX-License-Identifier: MIT\npragma solidity 0.8.30;\n\n/// @notice Stores application roots, not the EVM stateRoot. Research devnet.\ncontract StateAnchorRegistry {\n    struct Anchor { bytes32 root; uint256 blockNumber; bool exists; }\n    address public immutable authority;\n    bool public hasLatest;\n    uint64 public latestVersion;\n    bytes32 public latestRoot;\n    mapping(uint64 => Anchor) private anchors;\n    error Unauthorized();\n    error NonIncreasingVersion();\n    event StateAnchored(uint64 indexed version, bytes32 indexed root, uint256 blockNumber);\n\n    constructor() { authority = msg.sender; }\n    function anchor(uint64 version, bytes32 root) external {\n        if (msg.sender != authority) revert Unauthorized();\n        if (hasLatest && version <= latestVersion) revert NonIncreasingVersion();\n        anchors[version] = Anchor(root, block.number, true);\n        hasLatest = true;\n        latestVersion = version;\n        latestRoot = root;\n        emit StateAnchored(version, root, block.number);\n    }\n    function getAnchor(uint64 version) external view returns (bytes32, uint256, bool) {\n        Anchor memory a = anchors[version];\n        return (a.root, a.blockNumber, a.exists);\n    }\n    function latestAnchor() external view returns (bool, uint64, bytes32, uint256) {\n        return (hasLatest, latestVersion, latestRoot, anchors[latestVersion].blockNumber);\n    }\n}\n"
+    }
+  },
+  "settings": {
+    "optimizer": {
+      "enabled": true,
+      "runs": 200
+    },
+    "evmVersion": "berlin",
+    "outputSelection": {
+      "*": {
+        "*": [
+          "abi",
+          "metadata",
+          "evm.bytecode.object",
+          "evm.deployedBytecode.object",
+          "evm.deployedBytecode.immutableReferences"
+        ]
+      }
+    }
+  }
+}
